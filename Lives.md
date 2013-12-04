@@ -5,3 +5,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://marksteve.com/life/
 - http://chroto.github.io/life/
 - http://popomore.github.io/life/
+- http://doublefang.github.io/life/
