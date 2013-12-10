@@ -13,3 +13,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://timeline.owens.nl/
 - http://keheliya.github.io/life/
 - http://jrignacio.github.io/life/
+- http://xhacker.github.io/life/
