@@ -17,3 +17,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://yesoreyeram.github.io/life/
 - http://dnissley.com/life/
 - http://adubiel.com/life
+- http://hectorleiva.github.io/life/
