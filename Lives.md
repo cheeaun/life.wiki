@@ -19,3 +19,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://adubiel.com/life
 - http://hectorleiva.github.io/life/
 - http://mil3na.github.io/life/
+- http://jeromelachaud.github.io/life/
