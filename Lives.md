@@ -23,3 +23,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://www.rubyninja.org/life/
 - http://saurabh-kumar.com/life/
 - http://www.davidstraub.com/life/
+- [@mrcexii](http://tieubao.22journeys.com/life/)
