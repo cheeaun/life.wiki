@@ -31,3 +31,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://theosgit.github.io/life
 - http://wynlim.github.io/life
 - http://habi.github.io/life
+- http://missbossy.github.io/life/
