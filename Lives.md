@@ -32,3 +32,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://wynlim.github.io/life
 - http://habi.github.io/life
 - http://www.stickyrice.net/apps/life/
+- [@alexpnt](http://alexpnt.github.io/life)
