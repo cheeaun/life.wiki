@@ -29,8 +29,8 @@ This page collects a list of Lives. Feel free to add your own.
 - http://life.luisivan.net/
 - [@dalanMendonca](http://www.dalanm.com/life/)
 - http://theosgit.github.io/life
-- http://staceycarodos.com/life
 - http://wynlim.github.io/life
 - http://habi.github.io/life
 - http://www.stickyrice.net/apps/life/
 - [@alexpnt](http://alexpnt.github.io/life)
+- http://staceycardoso.com/life
