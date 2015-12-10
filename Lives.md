@@ -34,4 +34,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://www.stickyrice.net/apps/life/
 - [@alexpnt](http://alexpnt.github.io/life)
 - http://staceycardoso.com/life
-- http://life.chenyang.space
+- http://chenyang.space/life
