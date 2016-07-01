@@ -36,3 +36,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://staceycardoso.com/life
 - http://chenyang.space/life
 - http://zionsg.github.io/life
+- https://www.jesseadametz.com/life/
