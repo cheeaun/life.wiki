@@ -37,3 +37,4 @@ This page collects a list of Lives. Feel free to add your own.
 - http://chenyang.space/life
 - http://zionsg.github.io/life
 - https://www.jesseadametz.com/life/
+- https://rrjoson.github.io/life/
