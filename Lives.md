@@ -1,6 +1,5 @@
 This page collects a list of Lives. Feel free to add your own.
 
-- <http://akagi201.github.io/aklife>
 - http://chuyeow.github.io/life/
 - http://wilson-alcantara.github.io/life/
 - http://davidmerrique.github.io/life/
