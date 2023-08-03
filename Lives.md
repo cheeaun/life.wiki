@@ -39,3 +39,4 @@ This page collects a list of Lives. Feel free to add your own.
 - https://rrjoson.github.io/life/
 - http://mikelcalvo.net/life/
 - https://verrips.org/timeline/
+- https://mihaijulien.github.io/life/
